@@ -1,11 +1,9 @@
 <img width="400" height="705" alt="400px-The_Joestar_Family_and_it&#39;s_JoJo&#39;s" src="https://github.com/user-attachments/assets/8117b021-0724-4a2a-be11-11e8df041875" />
 
 ꒰ა ♡ ໒꒱ **Il piccolo mondo di Lizmeo** ✧
-
 Pansexual  
 They/Them/Any · 14 anni · 13/10  
 Potete chiamarmi Lizmeo oppure semplicemente Liz!
-
 **♡ Chi sono**
 Sono una persona gentile, premurosa e piuttosto sensibile. Mi piace stare in compagnia, conoscere nuove persone e fare amicizia. Sono estroversə, vivace e pienə di energia, anche se a volte tendo a pensare troppo alle cose.
 
